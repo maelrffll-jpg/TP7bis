@@ -58,7 +58,7 @@ public class Stationnement {
 	 */
 	@Override
 	public String toString() {
-		SimpleDateFormat dateFormat = new SimpleDateFormat("dd/MM/yyy");
+		SimpleDateFormat dateFormat = new SimpleDateFormat("dd/MM/yyyy");
 		return String.format("Stationnement{ entree=%s, %s }",
 				dateFormat.format(entree),
 				estEnCours() ? "en cours" : "sortie=" + dateFormat.format(fin));
